@@ -1,0 +1,14 @@
+Martin K. Schroder <info@fortmax.se>
+  - Original avr-vt100 / FORTMAX kernel VT100 state machine (2014)
+
+Skip Hansen
+  - Panologic / embedded VT100 extensions (256-color, 24-bit color, UTF-8, 2019)
+
+David Kuder (KR4OYK)
+  - TinyTMUX integration and standalone oyk-vt100 library refactor:
+    pure C99 core + C++98 wrapper, compact cell modes, O(1) row-map scrolling,
+    dirty-diff minimal-write renderer, edge-to-edge box drawing, 4x8 and 6x10 fonts,
+    and host/fuzz test suites (2026)
+
+X11 misc-fixed 6x10 Bitmap Font Contributors
+  - Public domain 6x10 fixed-width bitmap font ("Public domain font. Share and enjoy.")
